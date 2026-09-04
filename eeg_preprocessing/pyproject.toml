@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools==75.8.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dota2-eeg-preprocessing"
+version = "1.1.1"
+description = "Reproducible manual-review XDF-to-EEG preprocessing"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = "==3.12.*"
+dependencies = [
+  "matplotlib==3.9.4",
+  "numba==0.61.0",
+  "mne==1.9.0",
+  "numpy==1.26.4",
+  "pyxdf==1.16.8",
+  "scipy==1.15.1",
+]
+
+[project.scripts]
+eeg-preprocess = "eeg_preprocessing.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["eeg_preprocessing*"]
