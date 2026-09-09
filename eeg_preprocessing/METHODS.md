@@ -14,8 +14,8 @@ absolute LSL vector was retained as a separate sample-aligned sidecar and was no
 replaced by the regular MNE time axis.
 
 The complete signal was filtered before temporal cropping. A 50 Hz notch filter
-was applied to EEG channels, followed by a 2-40 Hz band-pass filter applied to EEG
-and EOG channels with MNE-Python 1.9.0 defaults. During manual review, hardcut and
+was applied to EEG channels, followed by a 2-40 Hz band-pass filter with MNE-Python 
+1.9.0 defaults. During manual review, hardcut and
 channel-annotation timestamps were mapped to the nearest corrected LSL sample. The
 pipeline verifies the raw-XDF hash, input sample count, and retained sample count
 against the completed decision file before continuing.
